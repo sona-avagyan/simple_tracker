@@ -1,6 +1,6 @@
 import time
 from simple_tracker.tracker import Tracker
-
+#............
 def read_file(path):
     with open(path, "r") as f:
         interval = f.read()
