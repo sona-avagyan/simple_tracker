@@ -1,0 +1,4 @@
+cd ..
+pwd
+nohup python3 -m simple_tracker.main > nohup.out 2>&1 &
+
